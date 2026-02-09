@@ -1,0 +1,1 @@
+document.getElementById("res-form").addEventListener("submit",e=>{e.preventDefault();document.getElementById("msg").innerHTML="🎉 Your table is reserved! We’ll contact you soon.";});

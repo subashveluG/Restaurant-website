@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reserve Table</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h2>Book Your Table</h2>
+  <form id="res-form" class="form-box">
+    <label>Name</label><input type="text" required>
+    <label>Date</label><input type="date" required>
+    <label>Time</label><input type="time" required>
+    <label>Guests</label><input type="number" min="1" max="20" required>
+    <button class="btn">Confirm Reservation</button>
+  </form>
+  <p id="msg"></p>
+  <script src="js/reservation.js"></script>
+</body>
+</html>

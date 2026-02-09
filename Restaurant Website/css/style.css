@@ -1,0 +1,9 @@
+body{font-family:Arial;margin:0;padding:20px;}
+header{text-align:center;padding:80px 20px;background:#ffb347;color:white;}
+.btn{display:inline-block;background:#ff5722;color:white;padding:10px 20px;text-decoration:none;margin-top:10px;border-radius:5px;}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.card{border:1px solid #ddd;padding:15px;border-radius:10px;}
+.card img{width:100%;border-radius:10px;}
+.big-img{width:100%;border-radius:10px;margin-bottom:20px;}
+.form-box{max-width:400px;background:#eee;padding:20px;border-radius:10px;}
+input{width:100%;padding:10px;margin-bottom:15px;}

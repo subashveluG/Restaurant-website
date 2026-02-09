@@ -1,0 +1,1 @@
+const list=document.getElementById("restaurant-list");restaurants.forEach(r=>{const card=document.createElement("div");card.className="card";card.innerHTML=`<img src="${r.image}"><h3>${r.name}</h3><p>${r.cuisine}</p><span>⭐ ${r.rating}</span><p>${r.price}</p><a href="restaurant.html?id=${r.id}" class="btn">View Details</a>`;list.appendChild(card);});
